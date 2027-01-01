@@ -8,6 +8,7 @@ O JSON repete fatos que a página já mostra. Não entram nota, review, rua, tel
 
 - Pessoa, em todas as páginas: `https://revigat.github.io/#person`
 - Site, em todas as páginas: `https://revigat.github.io/#website`
+- Organização Polaris (home pt/en): `https://revigat.github.io/polaris/#organization`
 - O resto usa a URL canônica daquela língua mais um fragmento: `#webpage`, `#product`, `#offer`, `#code`, `#software`, `#breadcrumb`, `#faq`
 
 A página em português aponta a versão em inglês com `workTranslation`. A página em inglês aponta a versão em português com `translationOfWork`. As URLs são as mesmas do hreflang.
@@ -37,7 +38,7 @@ O bloco `Person` é o mesmo em todas as páginas daquele idioma, para o `@id` n�
 
 ## O que cada página descreve
 
-Home, nos dois idiomas: `Person`, `WebSite`, e um nó que é `ProfilePage` e `WebPage`. A página é sobre a pessoa.
+Home, nos dois idiomas: `Person`, `WebSite`, `Organization` (Polaris) e um nó que é `ProfilePage` e `WebPage`. A página é sobre a pessoa. O `Person` aponta `worksFor` para a Polaris; a `WebPage` aponta `mentions` para a mesma organização. O card de produto Polaris na seção `#produto` liga para `https://revigat.github.io/polaris/`.
 
 Departamento de Marketing: `WebPage`, um nó `Product` e `CreativeWork` (pacote à venda e conjunto de arquivos), `Offer` com preço `200` e moeda `BRL`, URL do botão `https://pay.kiwify.com.br/1A9h6Z0`, `BreadcrumbList` (Início ou Home, depois a página) e `FAQPage`. As perguntas são o texto exato de `departamento-marketing/assets/app.js` ou `departamento-marketing/en/app.js`.
 
